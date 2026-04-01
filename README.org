@@ -1,0 +1,44 @@
+* Metriccano                                                               :TOC:
+  - [[#introduction][Introduction]]
+  - [[#directories][Directories]]
+  - [[#license][License]]
+
+** Introduction
+Metriccano is losely-based on a metal construction toy called [[https://en.wikipedia.org/wiki/Meccano]['Meccano']] dating
+back to the late 19th Century, invented by Mr. Hornby of model railway fame.
+During the 20th Century it became the rapid prototyping material of choice,
+being familiar, available, durable, and inexpensive. It was in imperial units
+with BSW fasteners, and marketed as "Engineering For Boys." We have moved on a
+bit from that.
+
+Metriccano is thus in metric units, using metric fasteners. The holes are spaced
+on a 10mm grid, the beams and plates are by default 5mm high and/or 10mm wide.
+The fasteners used are M3, though there is provision for 8ga countersunk
+woodscrews for fastening assemblies to breadboards.
+
+The parts can be reused over several projects, providing a convenient way of
+recycling 3D printed prototypes. They can also be "condensed" in OpenSCAD to
+combine parts without the use of fasteners, or simply joined on to other
+OpenSCAD modules to provide convenient, standard attachment points.
+
+Historical note: The original RepRap proof-of-concept 3D printing mechanism was
+made from Meccano, and so the whole thing has come full circle.
+
+This repository is a strandalone version of the original library files
+distributed in the [[https://github.com/VikOlliver/RepRapMicron][RepRapMicro]] project.
+
+** Directories
+*** scad - 3D CAD Object Files and Libraries
+
+Put details here.
+
+*** stl - Pre-build/rendered data files
+
+These are a collection of pre-configured and rendered object files, suitable for
+3D printing.
+
+** License
+GPL V3 or later - [[file:LICENSE][LICENSE]]
+
+This project is Distributed under the same license as the original [[https://github.com/VikOlliver/RepRapMicron][RepRapMicro]]
+project.
