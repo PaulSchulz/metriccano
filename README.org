@@ -30,9 +30,13 @@ distributed in the [[https://github.com/VikOlliver/RepRapMicron][RepRapMicro]] p
 ** Directories
 *** scad - 3D CAD Object Files and Libraries
 
+Directory: [[file:scad][scad]]
+
 Put details here.
 
 *** stl - Pre-build/rendered data files
+
+Directory: [[file:stl][stl]]
 
 These are a collection of pre-configured and rendered object files, suitable for
 3D printing.
