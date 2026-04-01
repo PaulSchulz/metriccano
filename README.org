@@ -25,7 +25,7 @@ Historical note: The original RepRap proof-of-concept 3D printing mechanism was
 made from Meccano, and so the whole thing has come full circle.
 
 This repository is a strandalone version of the original library files
-distributed in the [[https://github.com/VikOlliver/RepRapMicron][RepRapMicro]] project.
+distributed in the [[https://github.com/VikOlliver/RepRapMicron][RepRapMicro]] project, created by Vic Olliver.
 
 ** Directories
 *** scad - 3D CAD Object Files and Libraries
